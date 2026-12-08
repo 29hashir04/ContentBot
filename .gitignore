@@ -1,0 +1,12 @@
+.env
+config.json
+.venv/
+ref/
+work/
+state/
+logs/
+10sSample/
+Daily Posting Videos/
+__pycache__/
+
+*.pyc

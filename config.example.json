@@ -1,0 +1,53 @@
+{
+  "auto_daily_run": true,
+  "auto_approve": false,
+  "max_failures_per_stage": 3,
+
+  "research": {
+    "hashtags": ["robloxanimation", "blockyanimation", "animationmeme", "3danimation", "funnyanimation"],
+    "platforms": ["tiktok", "youtube_shorts"],
+    "results_per_hashtag": 25,
+    "max_age_days": 14,
+    "max_duration_seconds": 90,
+    "download_count": 3,
+    "cookies_from_browser": null
+  },
+
+  "analysis": {
+    "frames_per_video": 6
+  },
+
+  "story": {
+    "niche": "Funny, engaging short-form animated videos with fast hooks and a twist ending",
+    "style_mode": "adaptive",
+    "allowed_styles": ["threejs-blocky", "stickman-svg", "motion-graphics"],
+    "segments": 6,
+    "segment_seconds": 10
+  },
+
+  "voice": {
+    "engine": "edge-tts",
+    "default_voice": "en-US-AndrewNeural",
+    "rate": "+5%",
+    "pitch": "+0Hz"
+  },
+
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "sample_seconds": 10
+  },
+
+  "antigravity": {
+    "path": null,
+    "extra_args": ["--dangerously-skip-permissions"],
+    "model": null,
+    "analyze_timeout_minutes": 15,
+    "plan_timeout_minutes": 20,
+    "produce_timeout_minutes": 35
+  },
+
+  "ffmpeg_path": null,
+  "ffprobe_path": null
+}

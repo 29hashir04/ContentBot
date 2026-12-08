@@ -1,0 +1,2 @@
+# Optional: paste TikTok / Instagram / YouTube Shorts links here, one per line.
+# They are downloaded first, ahead of the hashtag search results.
